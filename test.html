@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>HTML_CSS_Examine</title>
+        <link rel="stylesheet" href="test.css">
+    </head>
+    <body>
+        <div class="wrapper">
+            <div id="header">
+                <h2>世界一甘いお店</h2>
+            </div>
+            <div class="container">
+                <div id="aside">
+                    <ul>
+                        <li>
+                            <a href="https://tng-cytech.com/">トップ</a>
+                        </li>
+                        <li>
+                            <a href="https://tng-cytech.com/">新着情報</a>
+                        </li>
+                        <li>
+                            <a href="https://alamode1970.com/">オススメのスイーツ</a> <!--個人的によく行くスイーツ屋さんです！！-->
+                        </li>
+                        <li>
+                            <a href="https://tng-cytech.com/">お問い合わせ</a>
+                        </li>
+                    </ul>
+                </div>
+                <div id="main">
+                    <table border="4" class="table">
+                        <tr>
+                            <th>お名前</th>
+                            <td>
+                                <input type="text" name="name" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>お近くのお店</th>
+                            <td>
+                                <select name="area">
+                                    <option value="北海道・東北">北海道・東北</option>
+                                    <option value="関東">関東</option>
+                                    <option value="中部">中部</option>
+                                    <option value="関西">関西</option>
+                                    <option value="中国・四国">中国・四国</option>
+                                    <option value="九州・沖縄">九州・沖縄</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>電話</th>
+                            <td>
+                                <input type="text" name="phone" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>電話番号</th>
+                            <td>
+                                <input type="tel" name="tel" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>メールアドレス</th>
+                            <td>
+                                <input type="text" name="mail" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>お問い合わせ種別</th>
+                            <td>
+                                <input type="radio" name="inquiry_type" value="商品について">商品について
+                                <input type="radio" name="inquiry_type" value="従業員について">従業員について
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>お問い合わせ内容</th>
+                            <td>
+                                <textarea name="inquiry" rows="5" cols="30" placeholder="詳細を入力してください"></textarea>
+                            </td>
+                        </tr>
+                    </table>
+                    <p class="submit-area">
+                        <input type="submit" value="送信">
+                    </p>
+                </div>
+            </div>
+            <div id="footer">
+            </div>
+        </div>
+    </body>
+</html>
